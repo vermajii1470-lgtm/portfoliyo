@@ -207,7 +207,7 @@ img {
 }
 .home__img {
   position: absolute;
-  right: 0;
+  right: -1.5rem;
   bottom: 0;
   width: 260px;
 }
@@ -452,6 +452,7 @@ img {
   }
   .home__img {
     width: 400px;
+    right: -2rem;
     bottom: 10%;
   }
   .about__container {

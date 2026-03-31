@@ -212,7 +212,7 @@ img{
 
     &__img{
         position: absolute;
-        right: 0;
+        right: -1.5rem;
         bottom: 0;
         width: 260px;
     }
@@ -489,6 +489,7 @@ img{
         
         &__img{
             width: 400px;
+            right: -2rem;
             bottom: 10%;
         }
     }
